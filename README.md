@@ -33,7 +33,7 @@ I’m **Chidanand S Kumbar**, a fresher with a **Diploma in Computer Science &am
 	</picture>
 </a>
 
-**Used Bike Price Prediction** · Python, Random Forest Regression, Flask. A project to estimate used bike prices.
+**Used Bike Price Prediction** · Python, Random Forest Regression, Flask. A project to estimate used bike prices. 
 
 <a href="https://github.com/search?q=Chidanand+Kumbar+Breast+Cancer+Detection&amp;type=repositories" target="_blank" rel="noopener noreferrer">
 	<picture>
