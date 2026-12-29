@@ -29,7 +29,7 @@ I’m **Chidanand S Kumbar**, a fresher with a **Diploma in Computer Science &am
 <a href="https://github.com/search?q=Chidanand+Kumbar+Used+Bike+Price+Prediction&amp;type=repositories" target="_blank" rel="noopener noreferrer">
 	<picture>
 		<source media="(prefers-color-scheme: light)" srcset="assets/readme/project-bike-light.svg">
-		<img src="assets/readme/project-bike-dark.svg" alt="Used Bike Price Prediction: estimate used bike prices with a Python Random Forest Regression model and Flask.">
+		<img src="assets/readme/project-bike-dark.svg" alt="Used Bike Price Prediction: estimate used bike prices with a Python Random Forest Regression model and Flask."> 
 	</picture>
 </a>
 
