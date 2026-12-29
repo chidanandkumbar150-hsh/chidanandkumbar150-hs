@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" role="img" aria-labelledby="title">
+  <title id="title">Orbital Circuit section divider</title>
+  <style>.track{stroke:#d4deeb}.arc{fill:none;stroke:#147cbd;stroke-width:1.5;stroke-dasharray:7 9;transform-origin:600px 42px;animation:spin 40s linear infinite}.node{fill:#735fc0;animation:glow 4s ease-in-out infinite alternate}@keyframes spin{to{transform:rotate(360deg)}}@keyframes glow{to{opacity:.42}}@media(prefers-reduced-motion:reduce){.arc,.node{animation:none}}</style>
+  <path class="track" d="M0 42H1200" stroke-width="1"/>
+  <path d="M0 42H495M705 42H1200" stroke="#9baec5" stroke-width="1"/>
+  <ellipse class="arc" cx="600" cy="42" rx="96" ry="24" transform="rotate(-12 600 42)"/>
+  <ellipse cx="600" cy="42" rx="80" ry="18" fill="none" stroke="#735fc0" stroke-opacity=".5" stroke-width="1"/>
+  <circle cx="504" cy="42" r="3" fill="#147cbd"/><circle cx="696" cy="42" r="3" class="node"/>
+  <circle cx="600" cy="42" r="5" fill="#f2f6fb" stroke="#147cbd" stroke-width="1.5"/>
+</svg>

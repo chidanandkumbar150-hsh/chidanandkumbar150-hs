@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" role="img" aria-labelledby="title desc">
+  <title id="title">Closing Orbital Circuit footer</title>
+  <desc id="desc">A closing banner with the phrase Keep learning. Keep building. and Chidanand S Kumbar’s name.</desc>
+  <style>text{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}.bg{fill:#f1f5fa}.track{stroke:#cbd7e6}.accent{fill:#147cbd}.primary{fill:#17263d}.muted{fill:#53647a}.orbit{fill:none;stroke:#735fc0;stroke-dasharray:5 10;transform-origin:1090px 104px;animation:spin 44s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.orbit{animation:none}}</style>
+  <rect width="1200" height="210" rx="8" class="bg"/><path class="track" d="M40 24H1160M40 184H1160" fill="none"/>
+  <text x="58" y="103" class="primary" font-size="42" font-weight="650">Keep learning. Keep building.</text>
+  <text x="60" y="145" class="muted" font-size="21">CHIDANAND S KUMBAR  ·  SOFTWARE DEVELOPER</text>
+  <ellipse cx="1090" cy="104" rx="70" ry="28" class="orbit" transform="rotate(-19 1090 104)"/><circle cx="1090" cy="104" r="27" fill="#e3ebf5" stroke="#147cbd"/><path d="M1090 85L1106 94V113L1090 122L1074 113V94Z" fill="none" stroke="#147cbd"/><circle cx="1155" cy="104" r="4" class="accent"/>
+</svg>

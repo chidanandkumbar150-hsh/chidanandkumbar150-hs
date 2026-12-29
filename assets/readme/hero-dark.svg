@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
+  <title id="title">Chidanand S Kumbar — orbital circuit</title>
+  <desc id="desc">A dark, technical banner with orbital wire lines, the name Chidanand S Kumbar, software developer role, and a concise value statement.</desc>
+  <style>
+    text{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}.base{fill:#080d17}.grid{stroke:#17243a;stroke-width:1}.orbit{fill:none;stroke:#4db4ff;stroke-width:1.5;stroke-dasharray:10 12;transform-origin:982px 240px;animation:turn 48s linear infinite}.orbit2{stroke:#a18aff;stroke-dasharray:3 10;animation:turnback 58s linear infinite}.pulse{animation:pulse 5s ease-in-out infinite alternate}.word{fill:#eff5ff}.muted{fill:#acb9ce}.blue{fill:#62c5ff}.violet{fill:#b5a4ff}.@keyframes turn{to{transform:rotate(360deg)}}@keyframes turnback{to{transform:rotate(-360deg)}}@keyframes pulse{to{opacity:.42}}@media(prefers-reduced-motion:reduce){.orbit,.orbit2,.pulse{animation:none}}
+  </style>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" class="grid"/></pattern>
+    <radialGradient id="glow"><stop stop-color="#2688e8" stop-opacity=".2"/><stop offset="1" stop-color="#080d17" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="480" rx="8" class="base"/>
+  <rect width="1200" height="480" rx="8" fill="url(#grid)" opacity=".55"/>
+  <ellipse cx="980" cy="240" rx="290" ry="260" fill="url(#glow)"/>
+  <path d="M0 413H1200" stroke="#26354d" stroke-width="1"/>
+  <g aria-hidden="true" opacity=".94">
+    <circle cx="980" cy="240" r="143" class="orbit"/>
+    <ellipse cx="980" cy="240" rx="205" ry="91" class="orbit orbit2" transform="rotate(-28 980 240)"/>
+    <ellipse cx="980" cy="240" rx="197" ry="80" fill="none" stroke="#28476d" stroke-width="1" transform="rotate(57 980 240)"/>
+    <circle cx="980" cy="240" r="72" fill="#0c1422" stroke="#43648e" stroke-width="1"/>
+    <path d="M980 169L1031 199V259L980 289L929 259V199Z" fill="none" stroke="#66c9ff" stroke-width="1.5" class="pulse"/>
+    <path d="M980 169V289M929 199L1031 259M1031 199L929 259" stroke="#7889bd" stroke-width="1" opacity=".72"/>
+    <circle cx="1121" cy="240" r="5" fill="#73dcff"/><circle cx="895" cy="155" r="4" fill="#b5a4ff"/>
+    <path d="M755 240H824M1136 240H1181" stroke="#476484"/>
+    <circle cx="824" cy="240" r="2" fill="#73dcff"/><circle cx="1136" cy="240" r="2" fill="#b5a4ff"/>
+  </g>
+  <g transform="translate(64 83)">
+    <text class="blue" font-size="17" font-weight="700" letter-spacing="3">PORTFOLIO / 2026</text>
+    <text class="word" y="94" font-size="70" font-weight="650" letter-spacing="-1">CHIDANAND S KUMBAR</text>
+    <text class="blue" y="151" font-size="28" font-weight="600">SOFTWARE DEVELOPER</text>
+    <text class="muted" y="203" font-size="24">Learning through code. Building toward useful software.</text>
+    <path d="M0 247H70" stroke="#62c5ff" stroke-width="2"/><circle cx="76" cy="247" r="3" fill="#b5a4ff"/>
+    <text class="muted" y="294" font-size="20">Diploma in Computer Science &amp; Engineering</text>
+    <text class="muted" y="327" font-size="20">Karnataka, India</text>
+  </g>
+</svg>

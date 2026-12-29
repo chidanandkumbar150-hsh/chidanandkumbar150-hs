@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+  <title id="title">Chidanand Kumbar technical skills map</title>
+  <desc id="desc">A connected orbital map grouping Python and Java, SQL and AI and machine learning, HTML and CSS, and Git and GitHub.</desc>
+  <style>text{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}.bg{fill:#090f1a}.grid{stroke:#17263a}.ink{fill:#eef4ff}.muted{fill:#96a7bf}.blue{fill:#68caff}.violet{fill:#b5a2ff}.wire{fill:none;stroke:#3b6288;stroke-width:1.5}.orbit{fill:none;stroke:#6bcfff;stroke-dasharray:6 9;transform-origin:600px 211px;animation:rotate 58s linear infinite}@keyframes rotate{to{transform:rotate(360deg)}}@media(max-width:600px){.blue,.violet{font-size:29px!important}.ink{font-size:36px!important}.muted{font-size:21px!important}}@media(prefers-reduced-motion:reduce){.orbit{animation:none}}</style>
+  <defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" class="grid"/></pattern></defs>
+  <rect width="1200" height="430" rx="8" class="bg"/><rect width="1200" height="430" rx="8" fill="url(#grid)" opacity=".45"/>
+  <g class="wire"><path d="M600 211C500 113 390 121 263 149M600 211C710 110 822 121 941 149M600 211C495 318 370 318 249 323M600 211C708 318 840 318 966 323"/><path d="M600 211C600 126 600 90 600 63M600 211V365" stroke-dasharray="3 8"/></g>
+  <ellipse cx="600" cy="211" rx="198" ry="78" class="orbit" transform="rotate(-8 600 211)"/>
+  <circle cx="600" cy="211" r="58" fill="#101c2c" stroke="#5cbfff" stroke-width="1.5"/><path d="M600 162L636 183V225L600 246L564 225V183Z" fill="none" stroke="#9b84ef" stroke-width="1.5"/><text x="600" y="218" class="ink" text-anchor="middle" font-size="19" font-weight="700">CSK</text>
+  <g text-anchor="middle"><circle cx="263" cy="149" r="6" fill="#6bcfff"/><text x="263" y="103" class="blue" font-size="17" font-weight="700" letter-spacing="1">LANGUAGES</text><text x="263" y="193" class="ink" font-size="24">Python  ·  Java</text>
+    <circle cx="941" cy="149" r="6" fill="#b5a2ff"/><text x="941" y="103" class="violet" font-size="17" font-weight="700" letter-spacing="1">DATA &amp; INTELLIGENCE</text><text x="941" y="193" class="ink" font-size="22">SQL  ·  AI &amp; Machine Learning</text>
+    <circle cx="249" cy="323" r="6" fill="#b5a2ff"/><text x="249" y="283" class="violet" font-size="17" font-weight="700" letter-spacing="1">WEB</text><text x="249" y="369" class="ink" font-size="24">HTML  ·  CSS</text>
+    <circle cx="966" cy="323" r="6" fill="#6bcfff"/><text x="966" y="283" class="blue" font-size="17" font-weight="700" letter-spacing="1">WORKFLOW</text><text x="966" y="369" class="ink" font-size="24">Git  ·  GitHub</text>
+  </g>
+  <text x="600" y="405" text-anchor="middle" class="muted" font-size="15" letter-spacing="2">A CONNECTED TOOLKIT, STILL IN MOTION</text>
+</svg>

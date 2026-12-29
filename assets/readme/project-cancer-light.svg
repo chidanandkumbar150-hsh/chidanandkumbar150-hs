@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Breast Cancer Detection project card</title>
+  <desc id="desc">A neural field illustration representing CNN image classification with Python and Flask.</desc>
+  <style>
+    text{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}.bg{fill:#f1f5fa}.grid{stroke:#dbe4ef}.primary{fill:#16243b}.secondary{fill:#4d5e75}.accent{fill:#725bb8}.wire{stroke:#8b7aba;stroke-opacity:.7}.cell{fill:#edf1f8;stroke:#755fc0;stroke-width:1.5}.orbit{fill:none;stroke:#147cbd;stroke-dasharray:5 10;transform-origin:285px 257px;animation:rotate 56s linear infinite}.node{animation:pulse 4s ease-in-out infinite alternate}@keyframes rotate{to{transform:rotate(-360deg)}}@keyframes pulse{to{opacity:.42}}@media(max-width:600px){.illustration{opacity:.12}.split{opacity:.1}.project-copy{transform:translate(58px,25px)}.project-copy .kicker{font-size:27px!important}.project-copy .primary{font-size:66px!important}.project-copy .result{font-size:40px!important}.project-copy .tech{font-size:34px!important}}@media(prefers-reduced-motion:reduce){.orbit,.node{animation:none}}
+  </style>
+  <defs><pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" class="grid"/></pattern></defs>
+  <rect width="1200" height="520" rx="8" class="bg"/><rect width="1200" height="520" rx="8" fill="url(#grid)" opacity=".72"/>
+  <path class="split" d="M570 0V520" stroke="#cbd7e6"/>
+  <g class="illustration" aria-hidden="true">
+    <ellipse cx="280" cy="260" rx="192" ry="91" class="orbit" stroke-width="2" transform="rotate(22 280 260)"/>
+    <path class="wire" d="M123 155L208 220L334 133L445 214L360 340L217 322L123 155M208 220L217 322M334 133L360 340M208 220L445 214" fill="none" stroke-width="1.5"/>
+    <circle class="cell node" cx="123" cy="155" r="27"/><circle class="cell" cx="208" cy="220" r="34"/><circle class="cell node" cx="334" cy="133" r="23"/><circle class="cell" cx="445" cy="214" r="30"/><circle class="cell node" cx="360" cy="340" r="27"/><circle class="cell" cx="217" cy="322" r="20"/>
+    <circle cx="208" cy="220" r="9" fill="#2186c1"/><circle cx="445" cy="214" r="7" fill="#755fc0"/><circle cx="360" cy="340" r="6" fill="#2186c1"/>
+    <path d="M183 220H233M208 195V245" stroke="#2186c1" stroke-width="2"/>
+    <text x="88" y="62" class="secondary" font-size="17" font-weight="700" letter-spacing="2">MODEL / 02</text>
+  </g>
+  <g class="project-copy" transform="translate(632 91)">
+    <text class="accent kicker" y="0" font-size="18" font-weight="700" letter-spacing="2">PROJECT 02  /  CLASSIFICATION</text>
+    <text class="primary" y="92" font-size="50" font-weight="650">Breast Cancer</text>
+    <text class="primary" y="151" font-size="50" font-weight="650">Detection</text>
+    <text class="secondary result" y="232" font-size="23">CNN image classification with Python.</text>
+    <path d="M0 292H62" stroke="#147cbd" stroke-width="2"/><circle cx="68" cy="292" r="3" fill="#755fc0"/>
+    <text class="accent tech" y="343" font-size="21" font-weight="650">PYTHON  ·  CNN</text>
+    <text class="accent tech" y="376" font-size="21" font-weight="650">DEEP LEARNING  ·  FLASK</text>
+  </g>
+</svg>
