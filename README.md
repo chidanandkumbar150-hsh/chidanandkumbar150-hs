@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-	<img src="images/profile.jpg" width="150" alt="Portrait of Chidanand S Kumbar">
+	<img src="images/profile.jpg" width="150" alt="Portrait of Chidanand Kumbar">
 </p>
 
 <p align="center">
