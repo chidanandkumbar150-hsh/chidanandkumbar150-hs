@@ -1,7 +1,7 @@
 <p align="center">
 	<picture>
 		<source media="(prefers-color-scheme: light)" srcset="assets/readme/hero-light.svg">
-		<img src="assets/readme/hero-dark.svg" alt="Chidanand S Kumbar, software developer. Learning through code and building toward useful software.">
+		<img src="assets/readme/hero-dark.svg" alt="Chidanand Kumbar, software developer. Learning through code and building toward useful software.">
 	</picture>
 </p>
 
