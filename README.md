@@ -17,7 +17,7 @@
 
 ## Hello
 
-I’m **Chidanand S Kumbar**, a fresher with a **Diploma in Computer Science &amp; Engineering** from **Government Polytechnic, Sadalga**, Karnataka, India. I’m interested in software development, Python, artificial intelligence, and machine learning.
+I’m **Chidanand Shankar Kumbar**, a fresher with a **Diploma in Computer Science &amp; Engineering** from **Government Polytechnic, Sadalga**, Karnataka, India. I’m interested in software development, Python, artificial intelligence, and machine learning.
 
 <picture>
 	<source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
