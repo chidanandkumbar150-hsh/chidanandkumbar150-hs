@@ -102,3 +102,4 @@ Then visit [http://localhost:8000](http://localhost:8000). The site uses plain H
 - `style.css` contains shared styles; `sections/` contains styles for each page section.
 - `script.js` handles the mobile menu, reveal animations, contact email, and current year.
 - `images/profile.jpg` is the hero portrait; `documents/resume.txt` is the downloadable resume.
+- `sections/certificates/Data Preprocessing.pdf` is linked from the Certificates section.
