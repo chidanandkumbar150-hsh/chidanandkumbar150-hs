@@ -28,6 +28,10 @@ if ("IntersectionObserver" in window && !reduceMotion) {
   const revealObserver = new IntersectionObserver((entries, observer) => {
     entries.forEach((entry) => {
       if (entry.isIntersecting) {
+        const revealSiblings = Array.from(entry.target.parentElement.children)
+          .filter((sibling) => sibling.hasAttribute("data-reveal"));
+        const delay = revealSiblings.indexOf(entry.target) * 110;
+        entry.target.style.setProperty("--reveal-delay", `${delay}ms`);
         entry.target.classList.add("is-visible");
         observer.unobserve(entry.target);
       }
@@ -37,6 +41,21 @@ if ("IntersectionObserver" in window && !reduceMotion) {
   revealItems.forEach((item) => revealObserver.observe(item));
 } else {
   revealItems.forEach((item) => item.classList.add("is-visible"));
+}
+
+if (!reduceMotion) {
+  let scrollFrame = 0;
+  const updateScrollProgress = () => {
+    const scrollableHeight = document.documentElement.scrollHeight - window.innerHeight;
+    const progress = scrollableHeight > 0 ? window.scrollY / scrollableHeight : 0;
+    document.documentElement.style.setProperty("--scroll-progress", String(progress));
+    scrollFrame = 0;
+  };
+
+  window.addEventListener("scroll", () => {
+    if (!scrollFrame) scrollFrame = window.requestAnimationFrame(updateScrollProgress);
+  }, { passive: true });
+  updateScrollProgress();
 }
 
 const contactForm = document.querySelector("#contact-form");

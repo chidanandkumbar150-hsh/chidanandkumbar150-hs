@@ -21,6 +21,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .container { width: min(1140px, calc(100% - 64px)); margin-inline: auto; }
 
 .site-header { position: sticky; z-index: 10; top: 0; border-bottom: 1px solid rgb(25 33 29 / 8%); background: rgb(245 244 239 / 92%); backdrop-filter: blur(16px); }
+.site-header::after { position: absolute; right: 0; bottom: -1px; left: 0; height: 2px; background: #85aa45; content: ""; pointer-events: none; transform: scaleX(var(--scroll-progress, 0)); transform-origin: left; }
 .nav { min-height: 82px; display: flex; align-items: center; justify-content: space-between; }
 .brand { display: inline-flex; align-items: center; gap: 12px; }
 .brand-mark { font-family: var(--serif); font-size: 30px; line-height: 1; letter-spacing: -3px; }
@@ -28,8 +29,9 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .brand-name { font-size: 10px; font-weight: 750; letter-spacing: .11em; line-height: 1.45; }
 .brand-name small { display: block; color: var(--muted); font-size: 8px; font-weight: 550; letter-spacing: .15em; }
 .nav-links { display: flex; align-items: center; gap: 34px; font-size: 12px; font-weight: 600; }
-.nav-links > a:not(.nav-cta) { transition: color .2s ease; }
+.nav-links > a:not(.nav-cta) { transition: color .2s ease, transform .2s ease; }
 .nav-links > a:not(.nav-cta):hover { color: #668c2f; }
+.nav-links > a:not(.nav-cta):hover { transform: translateY(-2px); }
 .nav-cta { padding: 12px 16px; border: 1px solid var(--line); border-radius: 3px; transition: background .2s ease, border-color .2s ease; }
 .nav-cta:hover { border-color: var(--green); background: var(--green); }
 .nav-cta span { padding-left: 14px; }
@@ -49,11 +51,12 @@ button, a { -webkit-tap-highlight-color: transparent; }
 
 .ticker { overflow: hidden; border-block: 1px solid var(--line); background: var(--paper-deep); }
 .ticker-track { display: flex; width: max-content; min-height: 58px; align-items: center; gap: 30px; animation: ticker-scroll 35s linear infinite; }
+.ticker:hover .ticker-track { animation-play-state: paused; }
 .ticker-track span { font-size: 9px; font-weight: 750; letter-spacing: .19em; white-space: nowrap; }
 .ticker-track i { color: #71973a; font-size: 13px; font-style: normal; }
 @keyframes ticker-scroll { to { transform: translateX(-50%); } }
 
-[data-reveal] { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.75,.2,1); }
+[data-reveal] { opacity: 0; transform: translateY(22px); transition: opacity .7s ease var(--reveal-delay, 0ms), transform .7s cubic-bezier(.2,.75,.2,1) var(--reveal-delay, 0ms); }
 [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
 .site-footer { border-top: 1px solid var(--line); }
 .footer-inner { display: flex; min-height: 96px; align-items: center; justify-content: space-between; gap: 24px; }

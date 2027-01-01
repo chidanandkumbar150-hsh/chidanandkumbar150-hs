@@ -4,9 +4,11 @@
 .contact-email { display: inline-flex; align-items: center; gap: 15px; padding-bottom: 8px; border-bottom: 1px solid #adb4a8; font-size: clamp(12px, 1.5vw, 16px); font-weight: 650; }
 .contact-email span { color: #78983f; }
 .social-links { display: flex; gap: 23px; margin-top: 26px; }
-.social-links a { color: var(--muted); font-size: 10px; font-weight: 650; }
+.social-links a { color: var(--muted); font-size: 10px; font-weight: 650; transition: color .2s ease, transform .2s ease; }
+.social-links a:hover { color: #668c2f; transform: translateY(-2px); }
 .social-links a span { margin-left: 5px; color: var(--ink); }
-.contact-form { display: flex; flex-direction: column; align-items: stretch; padding: 28px; border: 1px solid var(--line); background: #f0efe9; }
+.contact-form { display: flex; flex-direction: column; align-items: stretch; padding: 28px; border: 1px solid var(--line); background: #f0efe9; transition: border-color .3s ease, box-shadow .3s ease; }
+.contact-form:focus-within { border-color: #aebc96; box-shadow: 0 12px 28px rgb(36 43 37 / 6%); }
 .form-kicker { display: flex; justify-content: space-between; margin: 0 0 23px; color: var(--muted); font-size: 8px; font-weight: 700; letter-spacing: .13em; }
 .form-kicker span { color: #78983f; }
 .contact-form label { margin: 0 0 7px; font-size: 10px; font-weight: 700; }

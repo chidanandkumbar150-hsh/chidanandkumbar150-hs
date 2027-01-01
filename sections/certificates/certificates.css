@@ -1,5 +1,7 @@
-.certificate-card { position: relative; display: grid; grid-template-columns: 90px 1fr 1fr; align-items: center; gap: 30px; margin-top: 54px; padding: 48px; border: 1px solid var(--line); background: #f0efe9; }
-.certificate-icon { display: grid; width: 60px; height: 60px; place-items: center; border: 1px solid #c9cdc3; border-radius: 50%; color: #779c36; font-size: 27px; }
+.certificate-card { position: relative; display: grid; grid-template-columns: 90px 1fr 1fr; align-items: center; gap: 30px; margin-top: 54px; padding: 48px; border: 1px solid var(--line); background: #f0efe9; transition: transform .35s ease, box-shadow .35s ease; }
+.certificate-card:hover { transform: translateY(-4px); box-shadow: 0 16px 34px rgb(36 43 37 / 7%); }
+.certificate-icon { display: grid; width: 60px; height: 60px; place-items: center; border: 1px solid #c9cdc3; border-radius: 50%; color: #779c36; font-size: 27px; transition: transform .5s cubic-bezier(.2,.75,.2,1); }
+.certificate-card:hover .certificate-icon { transform: rotate(45deg); }
 .certificate-card .section-title { margin-top: 12px; font-size: clamp(36px, 4vw, 51px); }
 .certificate-card .eyebrow { font-size: 8px; }
 .certificate-note { max-width: 290px; margin: 0; color: var(--muted); font-size: 12px; line-height: 1.9; }
