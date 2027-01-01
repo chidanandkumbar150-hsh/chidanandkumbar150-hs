@@ -1,0 +1,33 @@
+CHIDANAND SHANKAR KUMBAR
+Aspiring Software Developer
+Karnataka, India
+
+CONTACT
+Email: chidanandkumbar150@gmail.com
+GitHub: https://github.com/chidanandkumbar150-hsh
+
+PROFILE
+Computer Science and Engineering diploma graduate interested in software development,
+Python, artificial intelligence, and machine learning. A fresher building practical
+projects while continuing to grow a technical foundation.
+
+EDUCATION
+Diploma in Computer Science & Engineering
+Government Polytechnic, Sadalga
+Karnataka, India
+
+TECHNICAL SKILLS
+Programming: Python, Java
+Database: SQL
+Web: HTML, CSS
+Version control: Git, GitHub
+Areas of interest: Artificial intelligence, machine learning
+
+PROJECTS
+Used Bike Price Prediction
+Python, Random Forest Regression, Flask
+A project to estimate used bike prices using a machine learning model.
+
+Breast Cancer Detection
+Python, Convolutional Neural Network (CNN), Flask
+A deep learning project exploring image classification.

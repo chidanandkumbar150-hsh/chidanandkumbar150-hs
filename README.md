@@ -85,3 +85,20 @@ The portfolio source does not list professional roles, internships, employers, o
 		<img src="assets/readme/footer-dark.svg" alt="Keep learning. Keep building. Chidanand S Kumbar, software developer.">
 	</picture>
 </p>
+
+## Run the portfolio locally
+
+Open `index.html` directly in a browser, or serve the project folder with a local static server:
+
+```sh
+python -m http.server 8000
+```
+
+Then visit [http://localhost:8000](http://localhost:8000). The site uses plain HTML, CSS, and JavaScript; no package installation or build step is needed.
+
+## Source structure
+
+- `index.html` contains the page content and accessible section landmarks.
+- `style.css` contains shared styles; `sections/` contains styles for each page section.
+- `script.js` handles the mobile menu, reveal animations, contact email, and current year.
+- `images/profile.jpg` is the hero portrait; `documents/resume.txt` is the downloadable resume.

@@ -1,0 +1,18 @@
+.certificate-card { position: relative; display: grid; grid-template-columns: 90px 1fr 1fr; align-items: center; gap: 30px; margin-top: 54px; padding: 48px; border: 1px solid var(--line); background: #f0efe9; }
+.certificate-icon { display: grid; width: 60px; height: 60px; place-items: center; border: 1px solid #c9cdc3; border-radius: 50%; color: #779c36; font-size: 27px; }
+.certificate-card .section-title { margin-top: 12px; font-size: clamp(36px, 4vw, 51px); }
+.certificate-card .eyebrow { font-size: 8px; }
+.certificate-note { max-width: 290px; margin: 0; color: var(--muted); font-size: 12px; line-height: 1.9; }
+.certificate-index { position: absolute; right: 20px; bottom: 17px; color: #8b9188; font-size: 8px; font-weight: 700; letter-spacing: .13em; }
+
+@media (max-width: 760px) {
+  .certificate-card { grid-template-columns: 58px 1fr; gap: 22px; margin-top: 40px; padding: 30px 24px 42px; }
+  .certificate-icon { width: 48px; height: 48px; font-size: 22px; }
+  .certificate-note { grid-column: 2; }
+}
+
+@media (max-width: 480px) {
+  .certificate-card { column-gap: 15px; padding-inline: 17px; }
+  .certificate-card .section-title { font-size: 36px; }
+  .certificate-note { font-size: 11px; }
+}
