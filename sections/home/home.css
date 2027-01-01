@@ -9,7 +9,8 @@
 .hero-copy > h1 { animation-delay: .16s; }
 .hero-copy > .hero-intro { animation-delay: .24s; }
 .hero-copy > .hero-actions { animation-delay: .32s; }
-.hero-copy > .hero-meta { animation-delay: .4s; }
+.hero-copy > .resume-alt { animation: hero-enter .72s .38s cubic-bezier(.2,.75,.2,1) both; }
+.hero-copy > .hero-meta { animation-delay: .46s; }
 @keyframes hero-enter { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
 .hero-copy .eyebrow { display: flex; align-items: center; gap: 9px; }
 .availability-dot { width: 7px; height: 7px; border-radius: 50%; background: #77a63a; box-shadow: 0 0 0 4px rgb(119 166 58 / 14%); }
@@ -19,6 +20,9 @@
 .hero-intro { max-width: 440px; margin: 0; color: #606961; font-size: 15px; line-height: 1.85; }
 .hero-intro strong { color: var(--ink); font-weight: 700; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 11px; margin-top: 32px; }
+.resume-alt { display: inline-block; margin-top: 14px; padding-bottom: 3px; border-bottom: 1px solid #c1c5bb; color: var(--muted); font-size: 9px; transition: color .2s ease, border-color .2s ease; }
+.resume-alt:hover { border-color: #6b9131; color: #6b9131; }
+.resume-alt span { margin-left: 4px; }
 .button { display: inline-flex; min-height: 48px; align-items: center; justify-content: space-between; gap: 27px; padding: 0 17px; border: 1px solid transparent; border-radius: 3px; font-size: 11px; font-weight: 700; transition: transform .2s ease, background .2s ease, border-color .2s ease; cursor: pointer; }
 .button:hover { transform: translateY(-2px); }
 .button > span { font-size: 15px; }

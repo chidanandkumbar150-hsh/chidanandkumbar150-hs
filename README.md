@@ -101,5 +101,5 @@ Then visit [http://localhost:8000](http://localhost:8000). The site uses plain H
 - `index.html` contains the page content and accessible section landmarks.
 - `style.css` contains shared styles; `sections/` contains styles for each page section.
 - `script.js` handles the mobile menu, reveal animations, contact email, and current year.
-- `images/profile.jpg` is the hero portrait; `documents/resume.txt` is the downloadable resume.
+- `images/profile.jpg` is the hero portrait; `documents/Chidanand_S_Kumbar_MNC_Resume(1).pdf` is the main resume download, with `documents/resume.txt` as a plain-text alternative.
 - `sections/certificates/Data Preprocessing.pdf` is linked from the Certificates section.
